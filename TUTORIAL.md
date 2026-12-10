@@ -221,4 +221,4 @@ vendor/             没有这个目录了：Three.js、MediaPipe 从 CDN 加载�
 
 ## 协议与致谢
 
-MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，修改者 Lang.One。执行代码：Bot Agent
+MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，人类操作修改者 Lang.One。实际执行编辑代码：Bot Agent。感谢 GitHub 原作者，感谢 AIGC，感谢 Bot！

@@ -6,8 +6,8 @@ A playable Christmas greeting card in a single page: your photos gather into a C
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-> 由 LangBot Agent 全网搜索 GitHub 项目（MIT）。本项目基于该仓库修改，修改者 Lang.One。执行代码：Bot Agent
-> Found by LangBot Agent via a web-wide GitHub search (MIT); modified by Lang.One. Code executed by Bot Agent.
+> MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，人类操作修改者 Lang.One。实际执行编辑代码：Bot Agent。感谢 GitHub 原作者，感谢 AIGC，感谢 Bot！
+> MIT. Found by LangBot Agent via a web-wide GitHub search; modified by human operator Lang.One; code executed by Bot Agent. Thanks to the original GitHub author, AIGC, and Bot!
 
 > 📖 手把手教程：[TUTORIAL.md](./TUTORIAL.md) —— 从零跑起来、换照片/音乐/文字、发布到网上、常见问题。
 
@@ -127,5 +127,5 @@ assets/             放你自己的社交分享预览图 og-image.png（可选�
 ## 协议与致谢
 
 - 本项目采用 [MIT 协议](LICENSE)。
-- 由 LangBot Agent 全网搜索 GitHub 项目（MIT）。本项目基于该仓库修改，修改者 Lang.One。执行代码：Bot Agent
+- MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，人类操作修改者 Lang.One。实际执行编辑代码：Bot Agent。感谢 GitHub 原作者，感谢 AIGC，感谢 Bot！
 - Three.js（MIT）、MediaPipe Tasks Vision（Apache 2.0）从 CDN 加载，见 `index.html` 的 importmap。
