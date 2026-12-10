@@ -14,7 +14,7 @@
 
 纯前端，没有框架，没有构建步骤，**打开网页就能玩**。开源版不带音乐和照片（版权原因），按下面换自己的；想直接看完整效果，去 [ai.lang.one/shapes](https://ai.lang.one/shapes/)。
 
-<video src="demo.mp4" controls width="100%"></video>
+<video src="https://github.com/Lonedo/christmas-3d-greeting-card/raw/main/demo.mp4" controls width="100%"></video>
 
 ## 功能
 
