@@ -221,4 +221,4 @@ vendor/             没有这个目录了：Three.js、MediaPipe 从 CDN 加载�
 
 ## 协议与致谢
 
-MIT 协议。基于 [Timo8848/gesture-Christmas_tree-3d_with_photo](https://github.com/Timo8848/gesture-Christmas_tree-3d_with_photo) 修改，原作者 Timo8848。
+MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，修改者 Lang.One。执行代码：Bot Agent
