@@ -1,0 +1,19 @@
+# 用户自己加的照片（示例文件除外）
+images/*.jpg
+images/*.jpeg
+images/*.png
+images/*.webp
+images/*.gif
+!images/manifest.example.json
+
+# 用户自己加的版权音乐（自带的 CC-BY 音频除外）
+music/*.mp3
+music/*.wav
+music/*.ogg
+music/*.flac
+!music/jingle-bells.mp3
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.log
