@@ -1,15 +1,18 @@
 # 互动圣诞贺卡 · Interactive Greeting Card
 
-一页可以玩的圣诞贺卡：照片聚成圣诞树 / 月亮 / 爱心等形状，划一下切开照片、集齐词句，还能录视频、生成海报发给朋友。
+**一页可以玩的圣诞贺卡：照片聚成圣诞树 / 月亮 / 爱心等形状，划一下切开照片、集齐词句，还能录视频、生成海报发给朋友。**
 
-A playable Christmas greeting card in a single page: your photos gather into a Christmas tree, moon, heart and other shapes; swipe to cut photos, collect words, record a video, and generate a poster to send to a friend.
+[▶ 在线体验（完整版）](https://ai.lang.one/shapes/) · [开源版](https://lonedo.github.io/christmas-3d-greeting-card/) · [📖 手把手教程](./TUTORIAL.md)
 
-![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[![Live Demo](https://img.shields.io/badge/demo-live-d4af37?style=flat-square)](https://ai.lang.one/shapes/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Three.js](https://img.shields.io/badge/three.js-r160-000000?style=flat-square&logo=three.js&logoColor=white)](https://threejs.org) [![MediaPipe](https://img.shields.io/badge/MediaPipe-hand%20tracking-00897B?style=flat-square)](https://developers.google.com/mediapipe)
 
-> MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，人类操作修改者 Lang.One。实际执行编辑代码：Bot Agent。感谢 GitHub 原作者，感谢 AIGC，感谢 Bot！
-> MIT. Found by LangBot Agent via a web-wide GitHub search; modified by human operator Lang.One; code executed by Bot Agent. Thanks to the original GitHub author, AIGC, and Bot!
+---
 
-> 📖 手把手教程：[TUTORIAL.md](./TUTORIAL.md) —— 从零跑起来、换照片/音乐/文字、发布到网上、常见问题。
+哈喽！这是一个可以玩的圣诞贺卡。✨
+
+照片粒子聚成圣诞树、月亮、爱心、铃铛等 8 种形状，划一下切开照片、集齐 10 个词句，还能录视频、生成海报发给朋友。
+
+纯前端，没有框架，没有构建步骤，**打开网页就能玩**。开源版不带音乐和照片（版权原因），按下面换自己的；想直接看完整效果，去 [ai.lang.one/shapes](https://ai.lang.one/shapes/)。
 
 ## 功能
 
@@ -27,8 +30,8 @@ A playable Christmas greeting card in a single page: your photos gather into a C
 
 ```bash
 # 1. 克隆
-git clone https://github.com/<你的账号>/greeting-card.git
-cd greeting-card
+git clone https://github.com/Lonedo/christmas-3d-greeting-card.git
+cd christmas-3d-greeting-card
 
 # 2. 本地跑起来（任选一种，浏览器直接打开 index.html 会因为 ES Module 跨域报错，必须用服务器）
 python3 -m http.server 8000
@@ -129,3 +132,9 @@ assets/             放你自己的社交分享预览图 og-image.png（可选�
 - 本项目采用 [MIT 协议](LICENSE)。
 - MIT 协议。由 LangBot Agent 全网搜索 GitHub 项目，本项目基于该仓库修改，人类操作修改者 Lang.One。实际执行编辑代码：Bot Agent。感谢 GitHub 原作者，感谢 AIGC，感谢 Bot！
 - Three.js（MIT）、MediaPipe Tasks Vision（Apache 2.0）从 CDN 加载，见 `index.html` 的 importmap。
+
+---
+
+**Merry Christmas! 🎅**
+
+如果你觉得这项目有点意思，欢迎 Star ⭐，或者 Fork 改成你喜欢的颜色！更多作品见 [ai.lang.one](https://ai.lang.one)。
